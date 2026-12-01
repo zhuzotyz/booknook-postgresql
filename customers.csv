@@ -1,0 +1,61 @@
+customer_id,full_name,city,signup_date,email
+1,Zhansaya Ospanova,Almaty,2025-01-15,user1@example.kz
+2,Kamila Omarova,almaty,2024-01-29,user2@example.kz
+3,Bauyrzhan Zhaksylykov,Astana,2024-01-22,user3@example.kz
+4,Aruzhan Kenzhebekova,Taraz,2025-07-25,user4@example.kz
+5,Saltanat Omarova,,2024-06-01,user5@example.kz
+6,Dias Mukanov, Taraz,2024-04-29,user6@example.kz
+7,Nurlan Suleimenov,Almaty,2024-08-26,user7@example.kz
+8,Kamila Kenzhebekova,karaganda,2025-06-09,user8@example.kz
+9,Aigerim Bekova,Astana,2024-03-08,
+10,Kamila Ospanova,Almaty,2024-07-26,user10@example.kz
+11,Yerlan Zhaksylykov,TARAZ,2025-08-27,user11@example.kz
+12,Alikhan Serikbayev,Almaty,2024-06-27,user12@example.kz
+13,Nursultan Mukanov,Astana,2024-06-20,user13@example.kz
+14,Nurlan Abenov,astana,2025-08-22,user14@example.kz
+15,Yerlan Tulegenov,Almaty,2025-05-19,user15@example.kz
+16,Ruslan Abenov,Karaganda,2024-12-15,user16@example.kz
+17,Amina Bekova,,2025-10-04,user17@example.kz
+18,Alikhan Omarov,Karaganda,2024-07-09,user18@example.kz
+19,Aruzhan Suleimenova,Aktobe ,2024-08-27,user19@example.kz
+20,Aruzhan Ospanova,Almaty,2025-01-14,user20@example.kz
+21,Arman Tulegenov,Astana,2024-01-21,
+22,Arman Ospanov,Taraz,2024-10-14,user22@example.kz
+23,Aliya Tulegenova,Astana,2025-10-21,user23@example.kz
+24,Zhansaya Omarova,Aktobe,2025-12-30,user24@example.kz
+25,Amina Omarova,Astana,2025-11-20,user25@example.kz
+26,Nursultan Zhaksylykov,ALMATY,2024-07-20,user26@example.kz
+27,Bauyrzhan Abenov,Shymkent,2024-02-23,user27@example.kz
+28,Nursultan Tulegenov,Astana,2024-01-26,user28@example.kz
+29,Aliya Bekova,Shymkent,2025-07-09,user29@example.kz
+30,Aigerim Tulegenova,Astana,2025-03-21,user30@example.kz
+31,Dilnaz Zhaksylykova,Almaty,2024-02-14,user31@example.kz
+32,Arman Kenzhebekov,Almaty,2025-10-02,user32@example.kz
+33,Timur Mukanov,,2024-05-14,user33@example.kz
+34,Timur Serikbayev,Almaty,2024-11-17,user34@example.kz
+35,Dilnaz Mukanova,Almaty,2025-07-14,user35@example.kz
+36,Aigerim Kenzhebekova,Almaty,2025-03-14,user36@example.kz
+37,Madina Dauletova,Aktobe ,2024-06-18,user37@example.kz
+38,Dana Mukanova,Astana,2025-03-22,user38@example.kz
+39,Askar Ospanov,Almaty,2024-12-25,user39@example.kz
+40,Nurlan Nurgaliyev,Karaganda,2025-10-13,
+41,Dana Bekova,Astana,2025-10-15,user41@example.kz
+42,Dana Omarova,Almaty,2024-04-20,user42@example.kz
+43,Aliya Omarova,Shymkent,2025-12-01,user43@example.kz
+44,Saltanat Kenzhebekova,Astana ,2025-04-21,user44@example.kz
+45,Bauyrzhan Ospanov,Almaty,2024-03-12,user45@example.kz
+46,Zhansaya Dauletova,Almaty,2024-01-12,user46@example.kz
+47,Nurlan Dauletov,Aktobe,2024-05-11,user47@example.kz
+48,Nursultan Suleimenov,,2024-08-12,user48@example.kz
+49,Aliya Kenzhebekova,Aktobe,2025-10-21,user49@example.kz
+50,Aigerim Abenova,Karaganda,2025-10-08,user50@example.kz
+51,Saltanat Dauletova,Shymkent,2024-02-08,user51@example.kz
+52,Bauyrzhan Kenzhebekov,Almaty,2024-12-06,user52@example.kz
+53,Timur Ospanov,Taraz,2024-05-30,user53@example.kz
+54,Dilnaz Nurgaliyeva,Pavlodar,2024-09-23,user54@example.kz
+55,Nurdana Soltanova,Aktobe,2025-09-21,user55@example.kz
+56,Karakat Komekbay,Shymkent,2025-06-07,user56@example.kz
+57,Symbat Duisen,Kyzylorda,2025-01-10,user57@example.kz
+58,Bauyrzhan Zhaksylykov,Astana,2025-04-24,dup58@example.kz
+59,ALIKHAN SERIKBAYEV ,Almaty,2024-07-16,dup59@example.kz
+60,Amina Omarova,Astana,2024-08-24,dup60@example.kz

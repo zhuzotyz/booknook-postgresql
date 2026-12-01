@@ -1,0 +1,43 @@
+book_id,title,author_id,category_id,price,publish_year,pages,stock
+1,1984,1,1,4200,1949,328,25
+2,Animal Farm,1,1,3250,1945,112,46
+3,Crime and Punishment,2,1,3850,1866,545,17
+4,The Brothers Karamazov,2,1,5500,1880,796,36
+5,War and Peace,3,1,7250,1869,1225,19
+6,Anna Karenina,3,1,6100,1878,864,39
+7,The Book of Words,4,1,4200,,300,0
+8,Abai Zholy,5,1,5400,1942,1000,32
+9,Pride and Prejudice,6,1,4150,1813,432,59
+10,Emma,6,1,4200,1815,474,56
+11,Murder on the Orient Express,7,2,3600,1934,256,74
+12,And Then There Were None,7,2,3150,1939,,47
+13,The ABC Murders,7,2,3500,1936,256,21
+14,Foundation,8,3,3950,1951,255,21
+15,"I, Robot",8,3,3550,1950,224,53
+16,The Caves of Steel,8,3,3100,1954,224,11
+17,Dune,9,3,4950,1965,688,75
+18,Dune Messiah,9,3,3900,1969,256,5
+19,The Hobbit,10,3,4250,1937,310,34
+20,The Fellowship of the Ring,10,3,3750,1954,423,53
+21,Sapiens,11,6,4800,2011,443,6
+22,Homo Deus,11,6,4200,2015,450,0
+23,21 Lessons for the 21st Century,11,6,4650,2018,372,63
+24,A Brief History of Time,12,4,4300,1988,256,66
+25,The Universe in a Nutshell,12,4,3100,2001,224,72
+26,Cosmos,13,4,4000,1980,396,63
+27,Contact,13,3,4150,1985,432,52
+28,Pale Blue Dot,13,4,3750,1994,429,11
+29,Clean Code,14,5,4450,2008,464,12
+30,Clean Architecture,14,5,4000,2017,,36
+31,The Clean Coder,14,5,3000,2011,256,75
+32,Designing Data-Intensive Applications,15,5,4150,2017,616,73
+33,"Thinking, Fast and Slow",16,6,4450,2011,499,31
+34,The Alchemist,17,2,2850,1988,208,77
+35,Brida,17,2,30000,1990,240,33
+36,Norwegian Wood,18,2,3000,1987,296,0
+37,Kafka on the Shore,18,2,3900,2002,505,45
+38,1Q84,18,2,5200,,928,35
+39,One Hundred Years of Solitude,19,2,3500,1967,417,52
+40,Love in the Time of Cholera,19,2,3350,1985,348,50
+41,Jamila,20,1,2850,1958,96,69
+42,The Day Lasts More Than a Hundred Years,20,2,3150,1980,352,53
